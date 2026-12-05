@@ -1,7 +1,7 @@
 # TF_IDF_text_analysis
 This is a project for school that performs simple theme analysis on a provided dataset of tweets
 
-## ** Directions ** 
+## Directions
 >you will utilize your Python environment to derive structure from unstructured data. 
 >You will utilize the data set "Airline Sentiment" from Kaggle open data sets located at https://www.kaggle.com/welkin10/airline-sentiment.
 >
@@ -10,7 +10,7 @@ This is a project for school that performs simple theme analysis on a provided d
 >
 >For the deliverable, provide your Python file and a .csv with your results added as a column to the original data set.
 
-## ** What I learned **
+## What I learned 
 - Term frequency-inverse document frequency
 - .csv file manipulation
 - How to use Python dictionaries and the difference between dictionaries, sets, and lists
